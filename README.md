@@ -2,7 +2,7 @@
 
 Start at the pier, launch a flying machine, or follow the redstone in two working demonstration worlds. Each save opens in Creative. No mod is required to play.
 
-[**Download the worlds and film**](https://github.com/noamjan2020/minecraft-worlds/releases/tag/v1.0.0) · [Cinder on CurseForge](https://www.curseforge.com/minecraft/worlds/cinder-ai-engineered-33-piston-door)
+[**Download the worlds and film**](https://github.com/noamjan2020/minecraft-worlds/releases/tag/v1.0.0) · [Noam_Jan on CurseForge](https://www.curseforge.com/members/noam_jan/projects) · [Cinder on CurseForge](https://www.curseforge.com/minecraft/worlds/cinder-ai-engineered-33-piston-door)
 
 **Install** — Extract one world ZIP into your Java Edition `saves` directory. Check that `level.dat` sits directly inside the world folder, then select the world in Singleplayer. Use a fresh folder to preserve existing saves. The automatic GitHub source archives contain the guide, not the worlds.
 
@@ -16,6 +16,8 @@ Board Riptide Pier at **−102, 65, 190** for the underwater section. For the sk
 
 ## Strix • Sky Mech
 
+![Strix above the launch range](https://raw.githubusercontent.com/noamjan2020/minecraft-worlds/main/gallery/Strix-Flight-Deck.png)
+
 [World](https://github.com/noamjan2020/minecraft-worlds/releases/download/v1.0.0/Strix-Java-26.4.1.zip) · [Background on TNT duplication](https://random-j-farmer.github.io/random-minecraft/2021/01/03/tnt-dupers.html)
 
 **Use only the disposable range included here.** This machine fires live in-game TNT. Keep it out of treasured worlds and shared servers. The 50 × 50 machine moves south, drops TNT and fires forward at the same time. Let the chunks load fully before you flip the lever at **0, −35, 58** once. Look up and wait about five seconds. Fly alongside to keep the whole assembly loaded.
@@ -23,6 +25,8 @@ Board Riptide Pier at **−102, 65, 190** for the underwater section. For the sk
 There is no steering, stop switch or automatic reset. Extract a fresh copy for another flight. The test covered 94 blocks of travel. Unloading sections mid-flight can break the machine. Servers that disable TNT duplication can change its behavior.
 
 ## Inkworks Access
+
+![The return portal and six loading lines in the Inkworks vault](https://raw.githubusercontent.com/noamjan2020/minecraft-worlds/main/gallery/Inkworks-Vault.png)
 
 [World](https://github.com/noamjan2020/minecraft-worlds/releases/download/v1.0.0/Inkworks-Access-World.zip) · [Two Litematica files, materials and test data](https://github.com/noamjan2020/minecraft-worlds/releases/download/v1.0.0/Inkworks-Access-Build-Guide.zip)
 
